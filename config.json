@@ -1,0 +1,12 @@
+{
+  "ownerNumber": "22892864375@s.whatsapp.net",
+  "botName": "SLAPET HACKER BOT",
+  "version": "3.0.0",
+  "prefix": ".",
+  "hijoeRetries": 3,
+  "autoReconnect": true,
+  "logPrivate": true,
+  "logOwnerMessages": true,
+  "autoDownloadStatus": true,
+  "autoDownloadMedia": true
+}
